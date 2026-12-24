@@ -1624,7 +1624,7 @@
             note: state.note,
             reflectionChecked: !!state.reflectionChecked,
             updatedAt: state.lastSaved,
-          }, { merge: true });
+          });
           setSaveStatusText(`클라우드 저장됨 (${timeStr})`, false);
           if (isManual) showToast(`클라우드에 저장되었습니다 (${timeStr}) ✓`);
         } catch (err) {
